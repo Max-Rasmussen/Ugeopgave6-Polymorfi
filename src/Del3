@@ -1,0 +1,10 @@
+
+Interfaces:
+Man kunne potentielt implementere et interface i Event og Venue klasserne, eftersom at de begge eksistere
+for at gøre noget udlukkende eksternt for spilleren. For eksempel kunne det være "NoUser" eller et eller andet.
+
+Polymorfi: Det eneste eksempel jeg kan tænke på, er at det ville ha gjort min battle of the bands betydelig nemmere.
+
+
+Hvis jeg skulle lave SP1 om, ville jeg nok laver et interface til ting spilleren skal interegere med, hvilken der har en effekt
+på spillerens fame, penge eller xp, og de ting spilleren ikke direkte kan interegere med.
